@@ -3,219 +3,486 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bryan Realpe — Desarrollo web Tienda Nube, e-commerce y automatización con IA</title>
-<meta name="description" content="Desarrollo tiendas Tienda Nube y automatización con inteligencia artificial (chatbots, flujos conectados) para pymes y profesionales de la salud y la estética.">
+<title>Bryan Realpe | Web Developer & Automation</title>
+<meta name="description" content="Portfolio de Bryan Realpe — desarrollador web y especialista en automatización con IA. Tiendas Tienda Nube, landings y flujos automatizados para pymes y profesionales.">
+<meta name="theme-color" content="#242424">
+<meta property="og:title" content="Bryan Realpe | Web Developer & Automation">
+<meta property="og:description" content="Portfolio de Bryan Realpe — desarrollador web y especialista en automatización con IA.">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<a class="skip-link" href="#main">Saltar al contenido</a>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a class="logo" href="#top">
-      <span class="logo-mark" aria-hidden="true">BR</span>
-      <span class="logo-text">
-        <span class="logo-name">Bryan Realpe</span>
-        <span class="logo-caption">Tiendas &amp; automatización</span>
-      </span>
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="Bryan Realpe — inicio">
+      <span class="logo-dot" aria-hidden="true"></span>
+      <span class="logo-text">Bryan Realpe</span>
     </a>
 
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-      <span class="nav-toggle-label">Menú</span>
-      <span class="nav-toggle-icon" aria-hidden="true"></span>
-    </button>
-
-    <nav id="primary-nav" class="primary-nav" aria-label="Principal">
-      <a href="#caso-de-estudio">Trabajo</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#contacto">Contacto</a>
+    <nav class="site-nav" aria-label="Principal">
+      <ul>
+        <li><a href="#top">Inicio</a></li>
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#services">Servicios</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
     </nav>
+
+    <a class="btn btn-primary btn-sm nav-cta" href="#contact">Hablemos</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú">
+      <span class="hamburger" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div id="mobile-nav" class="mobile-nav" hidden>
+    <ul>
+      <li><a href="#top">Inicio</a></li>
+      <li><a href="#about">Sobre mí</a></li>
+      <li><a href="#services">Servicios</a></li>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#contact">Contacto</a></li>
+      <li><a class="mobile-cta" href="#contact">Hablemos</a></li>
+    </ul>
   </div>
 </header>
 
-<main id="contenido">
+<main id="main">
 
-  <section class="hero" id="top">
-    <div class="hero-inner">
-      <div class="hero-copy">
-        <p class="status-chip"><span class="status-dot" aria-hidden="true"></span>Disponible para nuevos proyectos</p>
-        <h1>Desarrollo web para e-commerce y automatización con inteligencia artificial.</h1>
-        <p class="hero-lead">
-          Construyo tiendas en Tienda Nube para pymes y profesionales de la salud y
-          la estética, y sumo automatización con IA —chatbots y flujos que
-          responden por vos— para que ninguna consulta se pierda entre la tienda y
-          WhatsApp.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#caso-de-estudio">Ver el caso de estudio</a>
-          <a class="btn btn-secondary" href="https://wa.me/5491150435182" target="_blank" rel="noopener">
-            Escribime por WhatsApp
-          </a>
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        HOLA, SOY
+      </p>
+      <h1 class="hero-title">Bryan<br>Realpe</h1>
+      <p class="hero-role">Web Developer · Automation · Technology</p>
+      <p class="hero-desc">
+        Creo sitios web modernos, experiencias digitales y automatizaciones con IA
+        que ayudan a los negocios a crecer.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">
+          Ver proyectos
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#contact">Hablemos</a>
+      </div>
+      <p class="hero-available">
+        <span class="avail-dot" aria-hidden="true"></span>
+        Disponible para nuevos proyectos
+      </p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-block" aria-hidden="true"></div>
+      <div class="hero-photo">
+        <!-- REEMPLAZAR: pon tu foto en assets/profile.png (fondo transparente ideal). -->
+        <!-- Cuando la tengas, descomentá la línea <img> y borrá el placeholder de abajo. -->
+        <!-- <img src="assets/profile.png" alt="Bryan Realpe"> -->
+        <div class="photo-placeholder" role="img" aria-label="Foto de Bryan Realpe (a agregar)">
+          <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="100" cy="88" r="42" fill="currentColor"/>
+            <path d="M30 260 C30 190 60 158 100 158 C140 158 170 190 170 260 Z" fill="currentColor"/>
+          </svg>
+          <span class="placeholder-label">Tu foto va acá<br><code>assets/profile.png</code></span>
         </div>
       </div>
-
-      <div class="hero-mock" aria-hidden="true">
-        <div class="mock-window">
-          <p class="mock-crumbs"><span>Sérums</span><span class="mock-sep">/</span><span>Dermocosmética</span></p>
-          <div class="mock-image">
-            <div class="mock-image-inner"></div>
-          </div>
-          <div class="mock-info">
-            <p class="mock-name">Sérum Vitamina C 30ml</p>
-            <p class="mock-price">$18.900</p>
-            <span class="mock-stock">En stock</span>
-          </div>
-          <span class="mock-btn">Agregar al carrito</span>
+      <div class="hero-badge" aria-hidden="true">
+        <span class="badge-mark"></span>
+        <div>
+          <span class="badge-title">Freelance</span>
+          <span class="badge-sub">Buenos Aires, AR</span>
         </div>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section class="case-study" id="caso-de-estudio" aria-labelledby="case-study-title">
-    <div class="case-study-inner">
+  <a class="hero-scroll" href="#about" aria-label="Bajar a la sección Sobre mí">
+    <span></span>
+  </a>
+</section>
 
-      <div class="browser-chrome" aria-hidden="true">
-        <span class="chrome-dot"></span>
-        <span class="chrome-dot"></span>
-        <span class="chrome-dot"></span>
-        <span class="chrome-url">clinicasaltamirano.com.ar</span>
-      </div>
-
-      <div class="case-study-head">
-        <h2 id="case-study-title">Clínicas Altamirano</h2>
-        <p class="case-study-lead">
-          Dermocosmética profesional y medicina estética. Su catálogo vivía repartido
-          entre Instagram y WhatsApp — armamos una tienda propia donde ese catálogo
-          por fin tiene una estructura clara, de punta a punta.
-        </p>
-      </div>
-
-      <div class="case-study-grid">
-        <div class="case-study-col">
-          <h3>Catálogo organizado por categoría</h3>
-          <ul class="chip-list">
-            <li>Limpiadores</li>
-            <li>Tónicos</li>
-            <li>Sérums</li>
-            <li>Cremas</li>
-            <li>Contorno de ojos</li>
-            <li>Protección solar</li>
-            <li>Exfoliantes</li>
-            <li>Brumas</li>
-          </ul>
-        </div>
-
-        <div class="case-study-col">
-          <h3>Lo que se construyó</h3>
-          <ul class="feature-list">
-            <li>Integración con WhatsApp para asesoramiento personalizado en cada producto</li>
-            <li>Landing conectada al cuestionario "Creá tu rutina", que deriva al catálogo correspondiente</li>
-            <li>Carrito y checkout configurados de punta a punta</li>
-            <li>Newsletter integrada para retención de clientas</li>
-          </ul>
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-visual">
+      <div class="about-frame" aria-hidden="true"></div>
+      <div class="about-photo">
+        <!-- REEMPLAZAR: assets/about.png (foto secundaria, opcional) -->
+        <!-- <img src="assets/about.png" alt="Bryan Realpe trabajando"> -->
+        <div class="photo-placeholder photo-placeholder--sm" role="img" aria-label="Foto secundaria (a agregar)">
+          <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="100" cy="88" r="42" fill="currentColor"/>
+            <path d="M30 260 C30 190 60 158 100 158 C140 158 170 190 170 260 Z" fill="currentColor"/>
+          </svg>
+          <span class="placeholder-label"><code>assets/about.png</code></span>
         </div>
       </div>
+    </div>
 
-      <a class="case-study-link" href="https://clinicasaltamirano.com.ar" target="_blank" rel="noopener">
-        Visitar clinicasaltamirano.com.ar
-        <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+    <div class="about-copy">
+      <p class="section-eyebrow">Sobre mí</p>
+      <h2 class="section-title">Construyo cosas útiles con código y buen criterio.</h2>
+      <p>
+        Soy Bryan Realpe, desarrollador web y especialista en tecnología. Me dedico a
+        crear soluciones digitales modernas para pymes y profesionales que necesitan
+        estar en internet con algo mejor que una plantilla.
+      </p>
+      <p>
+        Trabajo con Tienda Nube para e-commerce, desarrollo landings a medida y sumo
+        automatización con IA — chatbots, flujos y conexiones entre herramientas — para
+        que el negocio siga funcionando incluso cuando vos no estás frente a la pantalla.
+      </p>
+      <div class="about-actions">
+        <a class="btn btn-primary" href="#projects">Conocer más</a>
+        <a class="btn btn-outline" href="assets/CV-Bryan-Realpe.pdf" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14M6 11l6 6 6-6M4 21h16"/></svg>
+          Descargar CV
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <header class="section-head">
+      <p class="section-eyebrow">Servicios</p>
+      <h2 class="section-title">Soluciones digitales para ayudarte a crecer.</h2>
+    </header>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <span class="service-num">01</span>
+        <span class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 9h20M8 14h8"/></svg>
+        </span>
+        <h3>Web Design</h3>
+        <p>Landings y sitios modernos, responsive y pensados para convertir visitas en clientes.</p>
+        <a href="#contact" class="service-link">
+          Ver servicio
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card">
+        <span class="service-num">02</span>
+        <span class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+        </span>
+        <h3>Web Development</h3>
+        <p>Desarrollo a medida — rápido, funcional y adaptado a lo que cada proyecto necesita.</p>
+        <a href="#contact" class="service-link">
+          Ver servicio
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card">
+        <span class="service-num">03</span>
+        <span class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h4l3 12h4l3-8h4"/></svg>
+        </span>
+        <h3>Automation con IA</h3>
+        <p>Chatbots y flujos automatizados con IA que responden por vos y conectan tus herramientas.</p>
+        <a href="#contact" class="service-link">
+          Ver servicio
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card">
+        <span class="service-num">04</span>
+        <span class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4H6z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+        </span>
+        <h3>E-commerce</h3>
+        <p>Tiendas Tienda Nube desde cero o rediseño de tiendas existentes para vender mejor online.</p>
+        <a href="#contact" class="service-link">
+          Ver servicio
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="container">
+    <header class="section-head">
+      <p class="section-eyebrow">Stack</p>
+      <h2 class="section-title">Tecnologías con las que trabajo.</h2>
+    </header>
+
+    <div class="skills-grid">
+      <div class="skills-col">
+        <h3 class="skills-cat">Frontend</h3>
+        <ul class="pill-list">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Tailwind</li>
+        </ul>
+      </div>
+      <div class="skills-col">
+        <h3 class="skills-cat">Backend</h3>
+        <ul class="pill-list">
+          <li>Python</li><li>PHP</li><li>MySQL</li><li>Node.js</li>
+        </ul>
+      </div>
+      <div class="skills-col">
+        <h3 class="skills-cat">Automation</h3>
+        <ul class="pill-list">
+          <li>n8n</li><li>IA / LLMs</li><li>WhatsApp API</li><li>Webhooks</li>
+        </ul>
+      </div>
+      <div class="skills-col">
+        <h3 class="skills-cat">Infrastructure</h3>
+        <ul class="pill-list">
+          <li>Git</li><li>Linux</li><li>Tienda Nube</li><li>WordPress</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="container">
+    <header class="section-head">
+      <p class="section-eyebrow">Selected Work</p>
+      <h2 class="section-title">Algunos proyectos en los que trabajé.</h2>
+    </header>
+
+    <div class="projects-grid">
+      <article class="project-card project-card--wide">
+        <a class="project-link" href="https://clinicasaltamirano.com.ar" target="_blank" rel="noopener">
+          <div class="project-thumb project-thumb--altamirano">
+            <div class="thumb-window">
+              <span class="thumb-crumbs">Sérums / Dermocosmética</span>
+              <span class="thumb-title">Clínicas Altamirano</span>
+              <span class="thumb-badge">En vivo</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-cat">E-commerce · Cliente real</span>
+            <h3>Clínicas Altamirano</h3>
+            <p>Tienda online completa en Tienda Nube para una marca de dermocosmética profesional, con catálogo por rutina de skincare, integración con WhatsApp y landing conectada al cuestionario "Creá tu rutina".</p>
+            <ul class="tag-list">
+              <li>Tienda Nube</li><li>E-commerce</li><li>UX/UI</li>
+            </ul>
+            <span class="project-cta">
+              Ver sitio
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </span>
+          </div>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb project-thumb--flow">
+          <svg class="thumb-nodes" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="30" y1="60" x2="80" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+            <line x1="120" y1="60" x2="170" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+            <circle cx="30" cy="60" r="10" fill="currentColor" opacity="0.5"/>
+            <circle cx="100" cy="60" r="14" fill="#FFB82E"/>
+            <circle cx="170" cy="60" r="10" fill="currentColor" opacity="0.5"/>
+          </svg>
+          <span class="thumb-tag">FLUJO IA</span>
+        </div>
+        <div class="project-meta">
+          <span class="project-cat">Automation · Proyecto personal</span>
+          <h3>Atención automática con IA</h3>
+          <p>Flujo en n8n que atiende consultas de una tienda por WhatsApp usando un LLM y deriva al humano cuando la consulta se sale del catálogo.</p>
+          <ul class="tag-list">
+            <li>n8n</li><li>IA</li><li>WhatsApp</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb project-thumb--saas">
+          <div class="thumb-skeleton">
+            <span></span><span></span><span></span><span class="thumb-btn"></span>
+          </div>
+          <span class="thumb-tag">SAAS LANDING</span>
+        </div>
+        <div class="project-meta">
+          <span class="project-cat">Web Design · Proyecto personal</span>
+          <h3>Landing para producto SaaS</h3>
+          <p>Landing conceptual para un producto SaaS de gestión de turnos — hero, precios, features y FAQ, todo responsive y con enfoque de conversión.</p>
+          <ul class="tag-list">
+            <li>HTML</li><li>CSS</li><li>Landing</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card project-card--wide">
+        <div class="project-thumb project-thumb--wellness">
+          <div class="thumb-collage">
+            <div class="collage-a"></div>
+            <div class="collage-b"></div>
+            <div class="collage-c"></div>
+          </div>
+          <span class="thumb-tag">ESTUDIO WELLNESS</span>
+        </div>
+        <div class="project-meta">
+          <span class="project-cat">Web Design · Proyecto personal</span>
+          <h3>Estudio de bienestar</h3>
+          <p>Landing conceptual para un estudio de yoga y meditación con reserva de clases y newsletter — un ejercicio de cómo bajar una identidad de marca a la web.</p>
+          <ul class="tag-list">
+            <li>Landing</li><li>Reservas</li><li>Newsletter</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <header class="section-head">
+      <p class="section-eyebrow">Proceso</p>
+      <h2 class="section-title">Cómo trabajo.</h2>
+    </header>
+
+    <ol class="process-list">
+      <li class="process-step">
+        <span class="step-num">01</span>
+        <h3>Descubrimiento</h3>
+        <p>Entiendo tu negocio, objetivos y a quién le hablás.</p>
+      </li>
+      <li class="process-step">
+        <span class="step-num">02</span>
+        <h3>Estrategia</h3>
+        <p>Defino la estructura, el contenido y la experiencia de la web.</p>
+      </li>
+      <li class="process-step">
+        <span class="step-num">03</span>
+        <h3>Desarrollo</h3>
+        <p>Construyo la solución con tecnologías modernas y foco en velocidad.</p>
+      </li>
+      <li class="process-step">
+        <span class="step-num">04</span>
+        <h3>Lanzamiento</h3>
+        <p>Publico, optimizo y dejo todo listo para crecer.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="cta" id="cta">
+  <div class="container cta-inner">
+    <div class="cta-block" aria-hidden="true"></div>
+    <div class="cta-copy">
+      <p class="section-eyebrow">Próximo paso</p>
+      <h2>¿Tenés un proyecto en mente?</h2>
+      <p>Construyamos algo que realmente haga la diferencia.</p>
+      <a class="btn btn-primary btn-lg" href="#contact">
+        Hablemos
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
       </a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="upcoming" id="proximos-proyectos" aria-labelledby="upcoming-title">
-    <div class="upcoming-inner">
-      <h2 id="upcoming-title">Próximos proyectos</h2>
-      <p class="upcoming-lead">
-        Todavía no hay nada para mostrar acá — pero el espacio ya está reservado.
-        En vez de rellenar con proyectos de mentira, dejo estos lugares vacíos
-        hasta tener algo real para compartir.
-      </p>
-      <div class="upcoming-slots">
-        <div class="upcoming-slot">
-          <span class="slot-caption">Próximo proyecto</span>
-          <span class="slot-label">Espacio reservado</span>
-        </div>
-        <div class="upcoming-slot">
-          <span class="slot-caption">Próximo proyecto</span>
-          <span class="slot-label">Espacio reservado</span>
-        </div>
-      </div>
+<section class="contact" id="contact">
+  <div class="container contact-inner">
+    <div class="contact-copy">
+      <p class="section-eyebrow">Contacto</p>
+      <h2 class="section-title">Trabajemos juntos.</h2>
+      <p class="contact-lead">Contame sobre tu proyecto y veamos cómo puedo ayudarte. Respondo primero por WhatsApp.</p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </span>
+          <a href="mailto:bryansti07realpe@gmail.com">bryansti07realpe@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </span>
+          <a href="https://wa.me/5491150435182" target="_blank" rel="noopener">+54 9 11 5043-5182</a>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </span>
+          <a href="https://github.com/BryanRealpe06" target="_blank" rel="noopener">github.com/BryanRealpe06</a>
+        </li>
+      </ul>
     </div>
-  </section>
 
-  <section class="services" id="servicios" aria-labelledby="services-title">
-    <div class="services-inner">
-      <h2 id="services-title">Servicios</h2>
-
-      <div class="services-group">
-        <h3 class="services-group-title">Tiendas en Tienda Nube</h3>
-        <ol class="services-list">
-          <li>
-            <span class="service-index">01</span>
-            <div class="service-copy">
-              <h4>Tienda desde cero</h4>
-              <p>Diseño, catálogo, medios de pago y envíos configurados en Tienda Nube.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-index">02</span>
-            <div class="service-copy">
-              <h4>Migración y rediseño</h4>
-              <p>Paso de otra plataforma a Tienda Nube, o rediseño de una tienda existente sin perder SEO ni pedidos.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-index">03</span>
-            <div class="service-copy">
-              <h4>Acompañamiento post-lanzamiento</h4>
-              <p>Ajustes, nuevas categorías y soporte una vez que la tienda ya está andando.</p>
-            </div>
-          </li>
-        </ol>
+    <form class="contact-form" novalidate>
+      <div class="form-row">
+        <label>
+          <span>Nombre</span>
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required autocomplete="email">
+        </label>
       </div>
-
-      <div class="services-group">
-        <h3 class="services-group-title">Automatización con IA</h3>
-        <ol class="services-list">
-          <li>
-            <span class="service-index">01</span>
-            <div class="service-copy">
-              <h4>Chatbots y atención automática</h4>
-              <p>Responden consultas del catálogo a cualquier hora y derivan a WhatsApp cuando la conversación lo necesita, para que ninguna consulta se quede sin respuesta.</p>
-            </div>
-          </li>
-          <li>
-            <span class="service-index">02</span>
-            <div class="service-copy">
-              <h4>Integraciones y flujos automatizados</h4>
-              <p>Conecto la tienda con WhatsApp, email marketing, cuestionarios y otras herramientas para que la información pase sola entre sistemas.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contacto" aria-labelledby="contact-title">
-    <div class="contact-inner">
-      <h2 id="contact-title">¿Charlamos sobre tu proyecto?</h2>
-      <p class="contact-lead">Tienda, automatización o las dos cosas — contame en qué estás pensando y vemos si encaja. Respondo primero por WhatsApp.</p>
-      <div class="contact-actions">
-        <a class="btn btn-primary" href="https://wa.me/5491150435182" target="_blank" rel="noopener">Escribime por WhatsApp</a>
-        <a class="btn btn-secondary" href="mailto:bryansti07realpe@gmail.com">bryansti07realpe@gmail.com</a>
-      </div>
-    </div>
-  </section>
+      <label>
+        <span>Proyecto</span>
+        <input type="text" name="project" placeholder="Ej: Tienda Tienda Nube para dermocosmética" required>
+      </label>
+      <label>
+        <span>Mensaje</span>
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">
+        Enviar mensaje
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </button>
+      <p class="form-note" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 
 </main>
 
 <footer class="site-footer">
-  <p>© <span id="year">2026</span> Bryan Realpe. Hecho a mano, sin plantillas.</p>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="logo" href="#top">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span class="logo-text">Bryan Realpe</span>
+      </a>
+      <p>Web Developer · Automation · Technology</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Pie">
+      <ul>
+        <li><a href="#top">Inicio</a></li>
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#services">Servicios</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-social">
+      <a href="https://github.com/BryanRealpe06" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      </a>
+      <a href="https://wa.me/5491150435182" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </a>
+      <a href="mailto:bryansti07realpe@gmail.com" aria-label="Email">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+      </a>
+    </div>
+
+    <p class="footer-copy">© <span id="year">2026</span> Bryan Realpe. Todos los derechos reservados.</p>
+  </div>
 </footer>
 
 <script src="script.js"></script>
