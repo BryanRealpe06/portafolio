@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -240,44 +240,101 @@
       <p class="section-eyebrow">Selected Work</p>
       <h2 class="section-title">Algunos proyectos en los que trabajé.</h2>
     </header>
+  </div>
 
-    <div class="projects-grid">
-      <article class="project-card project-card--wide">
-        <a class="project-link" href="https://clinicasaltamirano.com.ar" target="_blank" rel="noopener">
-          <div class="project-thumb project-thumb--altamirano">
-            <div class="thumb-window">
-              <span class="thumb-crumbs">Sérums / Dermocosmética</span>
-              <span class="thumb-title">Clínicas Altamirano</span>
-              <span class="thumb-badge">En vivo</span>
-            </div>
-          </div>
-          <div class="project-meta">
-            <span class="project-cat">E-commerce · Cliente real</span>
-            <h3>Clínicas Altamirano</h3>
-            <p>Tienda online completa en Tienda Nube para una marca de dermocosmética profesional, con catálogo por rutina de skincare, integración con WhatsApp y landing conectada al cuestionario "Creá tu rutina".</p>
-            <ul class="tag-list">
-              <li>Tienda Nube</li><li>E-commerce</li><li>UX/UI</li>
-            </ul>
-            <span class="project-cta">
-              Ver sitio
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-            </span>
-          </div>
-        </a>
-      </article>
+  <div class="coverflow" id="coverflow" aria-label="Carrusel de proyectos" role="region">
 
-      <article class="project-card">
-        <div class="project-thumb project-thumb--flow">
-          <svg class="thumb-nodes" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <line x1="30" y1="60" x2="80" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
-            <line x1="120" y1="60" x2="170" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
-            <circle cx="30" cy="60" r="10" fill="currentColor" opacity="0.5"/>
-            <circle cx="100" cy="60" r="14" fill="#FFB82E"/>
-            <circle cx="170" cy="60" r="10" fill="currentColor" opacity="0.5"/>
-          </svg>
+    <article class="cf-card">
+      <a class="cf-link" href="https://cariocashouse.com/" target="_blank" rel="noopener">
+        <div class="cf-thumb">
+          <img src="assets/proj-cariocas.png" alt="Sitio web de Cariocas House" loading="lazy" width="1280" height="800">
+          <span class="thumb-tag">EN VIVO</span>
+        </div>
+        <div class="cf-body">
+          <span class="project-cat">Diseño + Desarrollo · Proyecto propio</span>
+          <h3>Cariocas House</h3>
+          <p>Marca y sitio creados de cero: isotipo, logo, tipografía y paleta propias. Web de cotillón más un subdominio con dashboard de administración y login, todo alojado en Cloudflare.</p>
+          <ul class="tag-list">
+            <li>Branding</li><li>Diseño</li><li>Desarrollo</li><li>Cloudflare</li>
+          </ul>
+          <span class="project-cta">
+            Ver sitio
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </span>
+        </div>
+      </a>
+    </article>
+
+    <article class="cf-card">
+      <a class="cf-link" href="https://clinicasaltamirano.com.ar" target="_blank" rel="noopener">
+        <div class="cf-thumb">
+          <img src="assets/proj-altamirano.png" alt="Tienda online de Clínicas Altamirano" loading="lazy" width="1280" height="800">
+          <span class="thumb-tag">EN VIVO</span>
+        </div>
+        <div class="cf-body">
+          <span class="project-cat">E-commerce · Cliente real</span>
+          <h3>Clínicas Altamirano</h3>
+          <p>Tienda online completa en Tienda Nube para una marca de dermocosmética profesional, con catálogo por rutina de skincare, integración con WhatsApp y landing conectada al cuestionario "Creá tu rutina".</p>
+          <ul class="tag-list">
+            <li>Tienda Nube</li><li>E-commerce</li><li>UX/UI</li>
+          </ul>
+          <span class="project-cta">
+            Ver sitio
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </span>
+        </div>
+      </a>
+    </article>
+
+    <article class="cf-card">
+      <a class="cf-link" href="https://marinasaita.com/" target="_blank" rel="noopener">
+        <div class="cf-thumb">
+          <img src="assets/proj-marina.png" alt="Sitio web de Marina Saita" loading="lazy" width="1280" height="800">
+          <span class="thumb-tag">EN VIVO</span>
+        </div>
+        <div class="cf-body">
+          <span class="project-cat">Diseño web · Cliente real</span>
+          <h3>Marina Saita</h3>
+          <p>Sitio para una consultora de comunicación y posicionamiento. Diseño minimalista a partir del brand book del cliente, respetando su tipografía y su paleta de colores.</p>
+          <ul class="tag-list">
+            <li>Diseño web</li><li>Brand book</li><li>Landing</li>
+          </ul>
+          <span class="project-cta">
+            Ver sitio
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </span>
+        </div>
+      </a>
+    </article>
+
+    <article class="cf-card">
+      <a class="cf-link" href="https://bryanrealpe06.github.io/nexora/" target="_blank" rel="noopener">
+        <div class="cf-thumb">
+          <img src="assets/proj-nexora.png" alt="Landing SaaS de demostración Nexora" loading="lazy" width="1280" height="800">
+          <span class="thumb-tag">DEMO</span>
+        </div>
+        <div class="cf-body">
+          <span class="project-cat">SaaS Landing · Demo</span>
+          <h3>Nexora — Landing SaaS</h3>
+          <p>Landing SaaS ficticia de demostración: hero, mockups de dashboard en HTML/CSS, features, pricing, FAQ funcional y CTA final. Construida con Vanilla JS.</p>
+          <ul class="tag-list">
+            <li>HTML</li><li>CSS</li><li>Vanilla JS</li>
+          </ul>
+          <span class="project-cta">
+            Ver sitio
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </span>
+        </div>
+      </a>
+    </article>
+
+    <article class="cf-card">
+      <div class="cf-link">
+        <div class="cf-thumb cf-panel cf-panel--flow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="19" r="2.2"/><circle cx="19" cy="12" r="2.2"/><path d="M7 12h3m4 0h3M12 7v3m0 4v3M9 7l2 2m2-2-2 2"/></svg>
           <span class="thumb-tag">FLUJO IA</span>
         </div>
-        <div class="project-meta">
+        <div class="cf-body">
           <span class="project-cat">Automation · Proyecto personal</span>
           <h3>Atención automática con IA</h3>
           <p>Flujo en n8n que atiende consultas de una tienda por WhatsApp usando un LLM y deriva al humano cuando la consulta se sale del catálogo.</p>
@@ -285,41 +342,16 @@
             <li>n8n</li><li>IA</li><li>WhatsApp</li>
           </ul>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <article class="project-card">
-        <a class="project-link" href="https://bryanrealpe06.github.io/nexora/" target="_blank" rel="noopener">
-          <div class="project-thumb project-thumb--saas">
-            <div class="thumb-skeleton">
-              <span></span><span></span><span></span><span class="thumb-btn"></span>
-            </div>
-            <span class="thumb-tag">NEXORA</span>
-          </div>
-          <div class="project-meta">
-            <span class="project-cat">SaaS Landing · Demo</span>
-            <h3>Nexora — Landing SaaS</h3>
-            <p>Landing SaaS ficticia de demostración: hero, dashboard mockups construidos con HTML/CSS, features, pricing, FAQ funcional y CTA final. Publicada como proyecto destacado.</p>
-            <ul class="tag-list">
-              <li>HTML</li><li>CSS</li><li>Vanilla JS</li>
-            </ul>
-            <span class="project-cta">
-              Ver sitio
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-            </span>
-          </div>
-        </a>
-      </article>
-
-      <article class="project-card project-card--wide">
-        <div class="project-thumb project-thumb--wellness">
-          <div class="thumb-collage">
-            <div class="collage-a"></div>
-            <div class="collage-b"></div>
-            <div class="collage-c"></div>
-          </div>
+    <article class="cf-card">
+      <div class="cf-link">
+        <div class="cf-thumb cf-panel cf-panel--wellness">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c0 4-3 5-3 8a3 3 0 0 0 6 0c0-3-3-4-3-8z"/><path d="M5 21c2-3 5-3 7-3s5 0 7 3"/></svg>
           <span class="thumb-tag">ESTUDIO WELLNESS</span>
         </div>
-        <div class="project-meta">
+        <div class="cf-body">
           <span class="project-cat">Web Design · Proyecto personal</span>
           <h3>Estudio de bienestar</h3>
           <p>Landing conceptual para un estudio de yoga y meditación con reserva de clases y newsletter — un ejercicio de cómo bajar una identidad de marca a la web.</p>
@@ -327,8 +359,22 @@
             <li>Landing</li><li>Reservas</li><li>Newsletter</li>
           </ul>
         </div>
-      </article>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="container">
+    <div class="cf-controls">
+      <button class="cf-arrow" type="button" data-dir="-1" aria-label="Proyecto anterior">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="cf-dots" id="cf-dots" aria-hidden="true"></div>
+      <button class="cf-arrow" type="button" data-dir="1" aria-label="Proyecto siguiente">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
     </div>
+    <p class="cf-hint">Arrastrá o deslizá para explorar</p>
   </div>
 </section>
 

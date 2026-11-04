@@ -118,6 +118,129 @@
     });
   }
 
+  // ----- Projects coverflow -----
+  var coverflow = document.getElementById("coverflow");
+  if (coverflow) {
+    var cards = Array.prototype.slice.call(coverflow.querySelectorAll(".cf-card"));
+    var dotsWrap = document.getElementById("cf-dots");
+    var prevBtn = document.querySelector('.cf-arrow[data-dir="-1"]');
+    var nextBtn = document.querySelector('.cf-arrow[data-dir="1"]');
+    var dots = [];
+
+    cards.forEach(function (card, i) {
+      var dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "cf-dot";
+      dot.setAttribute("aria-label", "Ver proyecto " + (i + 1));
+      dot.addEventListener("click", function () { scrollToCard(i); });
+      if (dotsWrap) dotsWrap.appendChild(dot);
+      dots.push(dot);
+    });
+
+    function viewCenter() {
+      var r = coverflow.getBoundingClientRect();
+      return r.left + r.width / 2;
+    }
+    function cardCenter(card) {
+      var r = card.getBoundingClientRect();
+      return r.left + r.width / 2;
+    }
+    function nearestIndex() {
+      var c = viewCenter(), best = 0, bestDist = Infinity;
+      cards.forEach(function (card, i) {
+        var d = Math.abs(cardCenter(card) - c);
+        if (d < bestDist) { bestDist = d; best = i; }
+      });
+      return best;
+    }
+
+    function render() {
+      var c = viewCenter();
+      var width = coverflow.getBoundingClientRect().width || 1;
+      var active = nearestIndex();
+      cards.forEach(function (card, i) {
+        var offset = (cardCenter(card) - c) / width;
+        var k = Math.max(-1.1, Math.min(1.1, offset * 1.9));
+        var rotate = prefersReducedMotion ? 0 : -k * 42;
+        var scale = 1 - Math.min(Math.abs(k) * 0.22, 0.34);
+        var tz = prefersReducedMotion ? 0 : -Math.abs(k) * 150;
+        card.style.transform =
+          "translateZ(" + tz.toFixed(1) + "px) rotateY(" + rotate.toFixed(2) + "deg) scale(" + scale.toFixed(3) + ")";
+        card.style.opacity = (1 - Math.min(Math.abs(k) * 0.45, 0.5)).toFixed(3);
+        card.style.zIndex = String(100 - Math.round(Math.abs(offset) * 100));
+        card.classList.toggle("is-active", i === active);
+      });
+      dots.forEach(function (d, i) { d.classList.toggle("is-active", i === active); });
+      if (prevBtn) prevBtn.disabled = active === 0;
+      if (nextBtn) nextBtn.disabled = active === cards.length - 1;
+    }
+
+    function scrollToCard(i) {
+      i = Math.max(0, Math.min(cards.length - 1, i));
+      var delta = cardCenter(cards[i]) - viewCenter();
+      coverflow.scrollTo({
+        left: coverflow.scrollLeft + delta,
+        behavior: prefersReducedMotion ? "auto" : "smooth"
+      });
+    }
+
+    var ticking = false;
+    coverflow.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { render(); ticking = false; });
+    }, { passive: true });
+
+    var resizeTimer;
+    window.addEventListener("resize", function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(render, 120);
+    });
+
+    if (prevBtn) prevBtn.addEventListener("click", function () { scrollToCard(nearestIndex() - 1); });
+    if (nextBtn) nextBtn.addEventListener("click", function () { scrollToCard(nearestIndex() + 1); });
+
+    coverflow.setAttribute("tabindex", "0");
+    coverflow.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { e.preventDefault(); scrollToCard(nearestIndex() - 1); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); scrollToCard(nearestIndex() + 1); }
+    });
+
+    // Drag with mouse (touch uses native scroll + snap)
+    var dragging = false, startX = 0, startLeft = 0, moved = false;
+    coverflow.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "mouse") return;
+      dragging = true; moved = false;
+      startX = e.clientX; startLeft = coverflow.scrollLeft;
+      coverflow.classList.add("is-grabbing");
+    });
+    coverflow.addEventListener("pointermove", function (e) {
+      if (!dragging) return;
+      var dx = e.clientX - startX;
+      if (Math.abs(dx) > 4) moved = true;
+      coverflow.scrollLeft = startLeft - dx;
+    });
+    function endDrag() {
+      if (!dragging) return;
+      dragging = false;
+      coverflow.classList.remove("is-grabbing");
+      scrollToCard(nearestIndex());
+    }
+    coverflow.addEventListener("pointerup", endDrag);
+    coverflow.addEventListener("pointercancel", endDrag);
+    coverflow.addEventListener("pointerleave", endDrag);
+    // Avoid following a link when the pointer was dragged
+    coverflow.querySelectorAll("a.cf-link").forEach(function (lnk) {
+      lnk.addEventListener("click", function (e) { if (moved) e.preventDefault(); });
+    });
+
+    requestAnimationFrame(function () {
+      render();
+      setTimeout(render, 80);
+    });
+    window.addEventListener("load", function () { setTimeout(render, 100); });
+  }
+
   // ----- Footer year -----
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
