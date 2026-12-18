@@ -3,6 +3,55 @@
 
   var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // ----- Language (ES / EN) -----
+  var I18N = (function () {
+    var KEY = "lang";
+    var current = "es";
+    try {
+      var saved = localStorage.getItem(KEY);
+      if (saved === "en" || saved === "es") current = saved;
+    } catch (e) {}
+
+    function apply() {
+      document.documentElement.setAttribute("lang", current === "en" ? "en" : "es-AR");
+      document.body.setAttribute("data-lang", current);
+
+      document.querySelectorAll("[data-en]").forEach(function (el) {
+        if (el.getAttribute("data-es") === null) el.setAttribute("data-es", el.innerHTML);
+        el.innerHTML = current === "en" ? el.getAttribute("data-en") : el.getAttribute("data-es");
+      });
+      document.querySelectorAll("[data-en-ph]").forEach(function (el) {
+        if (el.getAttribute("data-es-ph") === null) el.setAttribute("data-es-ph", el.getAttribute("placeholder") || "");
+        el.setAttribute("placeholder", current === "en" ? el.getAttribute("data-en-ph") : el.getAttribute("data-es-ph"));
+      });
+      document.querySelectorAll("[data-en-aria]").forEach(function (el) {
+        if (el.getAttribute("data-es-aria") === null) el.setAttribute("data-es-aria", el.getAttribute("aria-label") || "");
+        el.setAttribute("aria-label", current === "en" ? el.getAttribute("data-en-aria") : el.getAttribute("data-es-aria"));
+      });
+      document.querySelectorAll(".lang-opt").forEach(function (o) {
+        o.classList.toggle("is-active", o.getAttribute("data-lang") === current);
+      });
+    }
+
+    return {
+      init: function () { apply(); },
+      set: function (l) {
+        current = (l === "en") ? "en" : "es";
+        try { localStorage.setItem(KEY, current); } catch (e) {}
+        apply();
+      },
+      toggle: function () { this.set(current === "en" ? "es" : "en"); },
+      get: function () { return current; }
+    };
+  })();
+
+  I18N.init();
+
+  var langToggle = document.getElementById("lang-toggle");
+  if (langToggle) {
+    langToggle.addEventListener("click", function () { I18N.toggle(); });
+  }
+
   // ----- Mobile nav toggle -----
   var toggle = document.querySelector(".nav-toggle");
   var mobileNav = document.getElementById("mobile-nav");
@@ -59,7 +108,7 @@
       ".section-head, " +
       ".services-grid .service-card, " +
       ".skills-grid .skills-col, " +
-      ".projects-grid .project-card, " +
+      ".brand-grid .brand-card, " +
       ".process-list .process-step, " +
       ".cta-inner, " +
       ".contact-inner > *"
@@ -84,6 +133,16 @@
   if (form) {
     var note = form.querySelector(".form-note");
     var fields = form.querySelectorAll("input, textarea");
+    var MSG = {
+      invalid: {
+        es: "Revisá los campos: falta algún dato o el formato no es válido.",
+        en: "Please check the fields: something is missing or the format isn't valid."
+      },
+      success: {
+        es: "Gracias — tu mensaje se preparó correctamente. Para una respuesta más rápida, escribime por WhatsApp.",
+        en: "Thanks — your message is ready. For a faster reply, reach me on WhatsApp."
+      }
+    };
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -98,14 +157,14 @@
       });
 
       if (!valid) {
-        note.textContent = "Revisá los campos: falta algún dato o el formato no es válido.";
+        note.textContent = MSG.invalid[I18N.get()];
         note.classList.remove("is-success");
         note.classList.add("is-error");
         return;
       }
 
       // No backend wired yet — leave a clear success state.
-      note.textContent = "Gracias — tu mensaje se preparó correctamente. Para una respuesta más rápida, escribime por WhatsApp.";
+      note.textContent = MSG.success[I18N.get()];
       note.classList.remove("is-error");
       note.classList.add("is-success");
       form.reset();
@@ -131,7 +190,7 @@
       var dot = document.createElement("button");
       dot.type = "button";
       dot.className = "cf-dot";
-      dot.setAttribute("aria-label", "Ver proyecto " + (i + 1));
+      dot.setAttribute("aria-label", "Ir al proyecto " + (i + 1));
       dot.addEventListener("click", function () { scrollToCard(i); });
       if (dotsWrap) dotsWrap.appendChild(dot);
       dots.push(dot);

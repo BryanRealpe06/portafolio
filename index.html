@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bryan Realpe | Web Developer & Automation</title>
-<meta name="description" content="Portfolio de Bryan Realpe — desarrollador web y especialista en automatización con IA. Tiendas Tienda Nube, landings y flujos automatizados para pymes y profesionales.">
+<title>Bryan Realpe | Web Designer & Automation</title>
+<meta name="description" content="Portfolio de Bryan Realpe — diseñador web y especialista en automatización con IA. Sitios a medida, identidad de marca y flujos automatizados para pymes y profesionales.">
 <meta name="theme-color" content="#242424">
-<meta property="og:title" content="Bryan Realpe | Web Developer & Automation">
-<meta property="og:description" content="Portfolio de Bryan Realpe — desarrollador web y especialista en automatización con IA.">
+<meta property="og:title" content="Bryan Realpe | Web Designer & Automation">
+<meta property="og:description" content="Diseñador web y especialista en automatización con IA — sitios a medida, identidad de marca y automatizaciones.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
-<body>
+<body data-lang="es">
 
-<a class="skip-link" href="#main">Saltar al contenido</a>
+<a class="skip-link" href="#main" data-en="Skip to content">Saltar al contenido</a>
 
 <header class="site-header" id="header">
   <div class="container header-inner">
@@ -27,29 +27,38 @@
 
     <nav class="site-nav" aria-label="Principal">
       <ul>
-        <li><a href="#top">Inicio</a></li>
-        <li><a href="#about">Sobre mí</a></li>
-        <li><a href="#services">Servicios</a></li>
-        <li><a href="#projects">Proyectos</a></li>
-        <li><a href="#contact">Contacto</a></li>
+        <li><a href="#top" data-en="Home">Inicio</a></li>
+        <li><a href="#about" data-en="About">Sobre mí</a></li>
+        <li><a href="#services" data-en="Services">Servicios</a></li>
+        <li><a href="#projects" data-en="Work">Proyectos</a></li>
+        <li><a href="#brand" data-en="Brand">Marca</a></li>
+        <li><a href="#contact" data-en="Contact">Contacto</a></li>
       </ul>
     </nav>
 
-    <a class="btn btn-primary btn-sm nav-cta" href="#contact">Hablemos</a>
+    <div class="header-actions">
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma / Switch language">
+        <span class="lang-opt" data-lang="es">ES</span>
+        <span class="lang-sep" aria-hidden="true">·</span>
+        <span class="lang-opt" data-lang="en">EN</span>
+      </button>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact" data-en="Let's talk">Hablemos</a>
+    </div>
 
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú" data-en-aria="Open menu">
       <span class="hamburger" aria-hidden="true"></span>
     </button>
   </div>
 
   <div id="mobile-nav" class="mobile-nav" hidden>
     <ul>
-      <li><a href="#top">Inicio</a></li>
-      <li><a href="#about">Sobre mí</a></li>
-      <li><a href="#services">Servicios</a></li>
-      <li><a href="#projects">Proyectos</a></li>
-      <li><a href="#contact">Contacto</a></li>
-      <li><a class="mobile-cta" href="#contact">Hablemos</a></li>
+      <li><a href="#top" data-en="Home">Inicio</a></li>
+      <li><a href="#about" data-en="About">Sobre mí</a></li>
+      <li><a href="#services" data-en="Services">Servicios</a></li>
+      <li><a href="#projects" data-en="Work">Proyectos</a></li>
+      <li><a href="#brand" data-en="Brand">Marca</a></li>
+      <li><a href="#contact" data-en="Contact">Contacto</a></li>
+      <li><a class="mobile-cta" href="#contact" data-en="Let's talk">Hablemos</a></li>
     </ul>
   </div>
 </header>
@@ -61,24 +70,24 @@
     <div class="hero-copy">
       <p class="hero-eyebrow">
         <span class="pulse-dot" aria-hidden="true"></span>
-        HOLA, SOY
+        <span data-en="HELLO, I'M">HOLA, SOY</span>
       </p>
       <h1 class="hero-title">Bryan<br>Realpe</h1>
-      <p class="hero-role">Web Developer · Automation · Technology</p>
-      <p class="hero-desc">
-        Creo sitios web modernos, experiencias digitales y automatizaciones con IA
+      <p class="hero-role" data-en="Web Design · Automation · AI">Diseño web · Automatización · IA</p>
+      <p class="hero-desc" data-en="I design and build modern websites and AI automations that help businesses grow.">
+        Diseño y desarrollo sitios web modernos y automatizaciones con IA
         que ayudan a los negocios a crecer.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">
-          Ver proyectos
+          <span data-en="See my work">Ver proyectos</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
-        <a class="btn btn-ghost" href="#contact">Hablemos</a>
+        <a class="btn btn-ghost" href="#contact" data-en="Let's talk">Hablemos</a>
       </div>
       <p class="hero-available">
         <span class="avail-dot" aria-hidden="true"></span>
-        Disponible para nuevos proyectos
+        <span data-en="Available for new projects">Disponible para nuevos proyectos</span>
       </p>
     </div>
 
@@ -97,7 +106,7 @@
     </div>
   </div>
 
-  <a class="hero-scroll" href="#about" aria-label="Bajar a la sección Sobre mí">
+  <a class="hero-scroll" href="#about" aria-label="Bajar a la sección Sobre mí" data-en-aria="Scroll to the About section">
     <span></span>
   </a>
 </section>
@@ -112,24 +121,24 @@
     </div>
 
     <div class="about-copy">
-      <p class="section-eyebrow">Sobre mí</p>
-      <h2 class="section-title">Diseño web y automatización, con buen criterio.</h2>
-      <p>
+      <p class="section-eyebrow" data-en="About">Sobre mí</p>
+      <h2 class="section-title" data-en="Web design and automation, done with craft.">Diseño web y automatización, con buen criterio.</h2>
+      <p data-en="I'm Bryan Realpe, a web designer and automation specialist. I build modern websites and custom digital solutions for businesses and professionals who want more than a template — and I lean on artificial intelligence to work faster and take every project further.">
         Soy Bryan Realpe, diseñador web y especialista en automatización. Creo sitios
         modernos y soluciones digitales a medida para pymes y profesionales que buscan
         algo mejor que una plantilla, y me apoyo en la inteligencia artificial para
         trabajar más rápido y llevar cada proyecto más lejos.
       </p>
-      <p>
+      <p data-en="I combine design, development and automation so everything runs on its own — from visual identity and the online store to the flows that keep the business moving, even when you're away from the screen.">
         Combino diseño, desarrollo y automatización para que todo funcione solo — desde
         la identidad visual y la tienda online hasta los flujos que mantienen el negocio
         en marcha, incluso cuando no estás frente a la pantalla.
       </p>
       <div class="about-actions">
-        <a class="btn btn-primary" href="#projects">Conocer más</a>
+        <a class="btn btn-primary" href="#projects" data-en="Learn more">Conocer más</a>
         <a class="btn btn-outline" href="assets/CV-Bryan-Realpe.pdf" download>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14M6 11l6 6 6-6M4 21h16"/></svg>
-          Descargar CV
+          <span data-en="Download CV">Descargar CV</span>
         </a>
       </div>
     </div>
@@ -139,8 +148,8 @@
 <section class="services" id="services">
   <div class="container">
     <header class="section-head">
-      <p class="section-eyebrow">Servicios</p>
-      <h2 class="section-title">Soluciones digitales para ayudarte a crecer.</h2>
+      <p class="section-eyebrow" data-en="Services">Servicios</p>
+      <h2 class="section-title" data-en="Digital solutions to help you grow.">Soluciones digitales para ayudarte a crecer.</h2>
     </header>
 
     <div class="services-grid">
@@ -149,10 +158,10 @@
         <span class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 9h20M8 14h8"/></svg>
         </span>
-        <h3>Web Design</h3>
-        <p>Landings y sitios modernos, responsive y pensados para convertir visitas en clientes.</p>
+        <h3 data-en="Web Design">Diseño web</h3>
+        <p data-en="Modern, responsive landing pages and sites built to turn visitors into customers.">Landings y sitios modernos, responsive y pensados para convertir visitas en clientes.</p>
         <a href="#contact" class="service-link">
-          Ver servicio
+          <span data-en="See service">Ver servicio</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
       </article>
@@ -162,10 +171,10 @@
         <span class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
         </span>
-        <h3>Web Development</h3>
-        <p>Desarrollo a medida — rápido, funcional y adaptado a lo que cada proyecto necesita.</p>
+        <h3 data-en="Web Development">Desarrollo web</h3>
+        <p data-en="Custom development — fast, functional and tailored to what each project needs.">Desarrollo a medida — rápido, funcional y adaptado a lo que cada proyecto necesita.</p>
         <a href="#contact" class="service-link">
-          Ver servicio
+          <span data-en="See service">Ver servicio</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
       </article>
@@ -175,10 +184,10 @@
         <span class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h4l3 12h4l3-8h4"/></svg>
         </span>
-        <h3>Automation con IA</h3>
-        <p>Chatbots y flujos automatizados con IA que responden por vos y conectan tus herramientas.</p>
+        <h3 data-en="AI Automation">Automatización con IA</h3>
+        <p data-en="AI chatbots and automated flows that reply for you and connect your tools.">Chatbots y flujos automatizados con IA que responden por vos y conectan tus herramientas.</p>
         <a href="#contact" class="service-link">
-          Ver servicio
+          <span data-en="See service">Ver servicio</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
       </article>
@@ -188,10 +197,10 @@
         <span class="service-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4H6z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
         </span>
-        <h3>E-commerce</h3>
-        <p>Tiendas Tienda Nube desde cero o rediseño de tiendas existentes para vender mejor online.</p>
+        <h3 data-en="E-commerce">E-commerce</h3>
+        <p data-en="Online stores built from scratch or redesigned so you sell better online.">Tiendas online desde cero o rediseño de tiendas existentes para vender mejor online.</p>
         <a href="#contact" class="service-link">
-          Ver servicio
+          <span data-en="See service">Ver servicio</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
       </article>
@@ -203,7 +212,7 @@
   <div class="container">
     <header class="section-head">
       <p class="section-eyebrow">Stack</p>
-      <h2 class="section-title">Tecnologías con las que trabajo.</h2>
+      <h2 class="section-title" data-en="Technologies I work with.">Tecnologías con las que trabajo.</h2>
     </header>
 
     <div class="skills-grid">
@@ -220,15 +229,15 @@
         </ul>
       </div>
       <div class="skills-col">
-        <h3 class="skills-cat">Automation</h3>
+        <h3 class="skills-cat" data-en="Automation">Automatización</h3>
         <ul class="pill-list">
           <li>n8n</li><li>IA / LLMs</li><li>WhatsApp API</li><li>Webhooks</li>
         </ul>
       </div>
       <div class="skills-col">
-        <h3 class="skills-cat">Infrastructure</h3>
+        <h3 class="skills-cat" data-en="Infrastructure">Infraestructura</h3>
         <ul class="pill-list">
-          <li>Git</li><li>Linux</li><li>Tienda Nube</li><li>WordPress</li>
+          <li>Git</li><li>Linux</li><li>Cloudflare</li><li>WordPress</li>
         </ul>
       </div>
     </div>
@@ -238,8 +247,8 @@
 <section class="projects" id="projects">
   <div class="container">
     <header class="section-head">
-      <p class="section-eyebrow">Selected Work</p>
-      <h2 class="section-title">Algunos proyectos en los que trabajé.</h2>
+      <p class="section-eyebrow" data-en="Selected Work">Trabajo seleccionado</p>
+      <h2 class="section-title" data-en="A selection of projects I've worked on.">Algunos proyectos en los que trabajé.</h2>
     </header>
   </div>
 
@@ -249,17 +258,17 @@
       <a class="cf-link" href="https://cariocashouse.com/" target="_blank" rel="noopener">
         <div class="cf-thumb">
           <img src="assets/proj-cariocas.png" alt="Sitio web de Cariocas House" loading="lazy" width="1280" height="800">
-          <span class="thumb-tag">EN VIVO</span>
+          <span class="thumb-tag" data-en="LIVE">EN VIVO</span>
         </div>
         <div class="cf-body">
-          <span class="project-cat">Diseño + Desarrollo · Proyecto propio</span>
+          <span class="project-cat" data-en="Design + Development · Own project">Diseño + Desarrollo · Proyecto propio</span>
           <h3>Cariocas House</h3>
-          <p>Marca y sitio creados de cero: isotipo, logo, tipografía y paleta propias. Web de cotillón más un subdominio con dashboard de administración y login, todo alojado en Cloudflare.</p>
+          <p data-en="Brand and site built from scratch: symbol, logo, typography and a custom palette. A party-supplies store plus an admin dashboard with login on a subdomain, all hosted on Cloudflare.">Marca y sitio creados de cero: isotipo, logo, tipografía y paleta propias. Web de cotillón más un subdominio con dashboard de administración y login, todo alojado en Cloudflare.</p>
           <ul class="tag-list">
-            <li>Branding</li><li>Diseño</li><li>Desarrollo</li><li>Cloudflare</li>
+            <li data-en="Branding">Branding</li><li data-en="Design">Diseño</li><li data-en="Development">Desarrollo</li><li>Cloudflare</li>
           </ul>
           <span class="project-cta">
-            Ver sitio
+            <span data-en="Visit site">Ver sitio</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </span>
         </div>
@@ -270,17 +279,17 @@
       <a class="cf-link" href="https://clinicasaltamirano.com.ar" target="_blank" rel="noopener">
         <div class="cf-thumb">
           <img src="assets/proj-altamirano.png" alt="Tienda online de Clínicas Altamirano" loading="lazy" width="1280" height="800">
-          <span class="thumb-tag">EN VIVO</span>
+          <span class="thumb-tag" data-en="LIVE">EN VIVO</span>
         </div>
         <div class="cf-body">
-          <span class="project-cat">E-commerce · Cliente real</span>
+          <span class="project-cat" data-en="E-commerce · Real client">E-commerce · Cliente real</span>
           <h3>Clínicas Altamirano</h3>
-          <p>Tienda online completa en Tienda Nube para una marca de dermocosmética profesional, con catálogo por rutina de skincare, integración con WhatsApp y landing conectada al cuestionario "Creá tu rutina".</p>
+          <p data-en="A complete online store on Tienda Nube for a professional skincare brand, with a catalog organized by skincare routine, WhatsApp integration and a landing linked to the 'Build your routine' quiz.">Tienda online completa en Tienda Nube para una marca de dermocosmética profesional, con catálogo por rutina de skincare, integración con WhatsApp y landing conectada al cuestionario "Creá tu rutina".</p>
           <ul class="tag-list">
             <li>Tienda Nube</li><li>E-commerce</li><li>UX/UI</li>
           </ul>
           <span class="project-cta">
-            Ver sitio
+            <span data-en="Visit site">Ver sitio</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </span>
         </div>
@@ -291,17 +300,17 @@
       <a class="cf-link" href="https://marinasaita.com/" target="_blank" rel="noopener">
         <div class="cf-thumb">
           <img src="assets/proj-marina.png" alt="Sitio web de Marina Saita" loading="lazy" width="1280" height="800">
-          <span class="thumb-tag">EN VIVO</span>
+          <span class="thumb-tag" data-en="LIVE">EN VIVO</span>
         </div>
         <div class="cf-body">
-          <span class="project-cat">Diseño web · Cliente real</span>
+          <span class="project-cat" data-en="Web design · Real client">Diseño web · Cliente real</span>
           <h3>Marina Saita</h3>
-          <p>Sitio para una consultora de comunicación y posicionamiento. Diseño minimalista a partir del brand book del cliente, respetando su tipografía y su paleta de colores.</p>
+          <p data-en="Site for a communication and positioning consultant. A minimalist design based on the client's brand book, respecting its typography and color palette.">Sitio para una consultora de comunicación y posicionamiento. Diseño minimalista a partir del brand book del cliente, respetando su tipografía y su paleta de colores.</p>
           <ul class="tag-list">
-            <li>Diseño web</li><li>Brand book</li><li>Landing</li>
+            <li data-en="Web design">Diseño web</li><li>Brand book</li><li>Landing</li>
           </ul>
           <span class="project-cta">
-            Ver sitio
+            <span data-en="Visit site">Ver sitio</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </span>
         </div>
@@ -315,14 +324,14 @@
           <span class="thumb-tag">DEMO</span>
         </div>
         <div class="cf-body">
-          <span class="project-cat">SaaS Landing · Demo</span>
+          <span class="project-cat" data-en="SaaS Landing · Demo">SaaS Landing · Demo</span>
           <h3>Nexora — Landing SaaS</h3>
-          <p>Landing SaaS ficticia de demostración: hero, mockups de dashboard en HTML/CSS, features, pricing, FAQ funcional y CTA final. Construida con Vanilla JS.</p>
+          <p data-en="A fictional SaaS landing demo: hero, HTML/CSS dashboard mockups, features, pricing, a working FAQ and a final CTA. Built with vanilla JS.">Landing SaaS ficticia de demostración: hero, mockups de dashboard en HTML/CSS, features, pricing, FAQ funcional y CTA final. Construida con Vanilla JS.</p>
           <ul class="tag-list">
             <li>HTML</li><li>CSS</li><li>Vanilla JS</li>
           </ul>
           <span class="project-cta">
-            Ver sitio
+            <span data-en="Visit site">Ver sitio</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </span>
         </div>
@@ -333,12 +342,12 @@
       <div class="cf-link">
         <div class="cf-thumb cf-panel cf-panel--flow">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="19" r="2.2"/><circle cx="19" cy="12" r="2.2"/><path d="M7 12h3m4 0h3M12 7v3m0 4v3M9 7l2 2m2-2-2 2"/></svg>
-          <span class="thumb-tag">FLUJO IA</span>
+          <span class="thumb-tag" data-en="AI FLOW">FLUJO IA</span>
         </div>
         <div class="cf-body">
-          <span class="project-cat">Automation · Proyecto personal</span>
-          <h3>Atención automática con IA</h3>
-          <p>Flujo en n8n que atiende consultas de una tienda por WhatsApp usando un LLM y deriva al humano cuando la consulta se sale del catálogo.</p>
+          <span class="project-cat" data-en="Automation · Personal project">Automation · Proyecto personal</span>
+          <h3 data-en="Automated support with AI">Atención automática con IA</h3>
+          <p data-en="An n8n flow that handles a store's WhatsApp inquiries using an LLM and hands off to a human when the question falls outside the catalog.">Flujo en n8n que atiende consultas de una tienda por WhatsApp usando un LLM y deriva al humano cuando la consulta se sale del catálogo.</p>
           <ul class="tag-list">
             <li>n8n</li><li>IA</li><li>WhatsApp</li>
           </ul>
@@ -350,14 +359,14 @@
       <div class="cf-link">
         <div class="cf-thumb cf-panel cf-panel--wellness">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c0 4-3 5-3 8a3 3 0 0 0 6 0c0-3-3-4-3-8z"/><path d="M5 21c2-3 5-3 7-3s5 0 7 3"/></svg>
-          <span class="thumb-tag">ESTUDIO WELLNESS</span>
+          <span class="thumb-tag" data-en="WELLNESS STUDIO">ESTUDIO WELLNESS</span>
         </div>
         <div class="cf-body">
-          <span class="project-cat">Web Design · Proyecto personal</span>
-          <h3>Estudio de bienestar</h3>
-          <p>Landing conceptual para un estudio de yoga y meditación con reserva de clases y newsletter — un ejercicio de cómo bajar una identidad de marca a la web.</p>
+          <span class="project-cat" data-en="Web Design · Personal project">Web Design · Proyecto personal</span>
+          <h3 data-en="Wellness studio">Estudio de bienestar</h3>
+          <p data-en="A concept landing for a yoga and meditation studio with class booking and a newsletter — an exercise in turning a brand identity into a website.">Landing conceptual para un estudio de yoga y meditación con reserva de clases y newsletter — un ejercicio de cómo bajar una identidad de marca a la web.</p>
           <ul class="tag-list">
-            <li>Landing</li><li>Reservas</li><li>Newsletter</li>
+            <li>Landing</li><li data-en="Booking">Reservas</li><li>Newsletter</li>
           </ul>
         </div>
       </div>
@@ -367,45 +376,105 @@
 
   <div class="container">
     <div class="cf-controls">
-      <button class="cf-arrow" type="button" data-dir="-1" aria-label="Proyecto anterior">
+      <button class="cf-arrow" type="button" data-dir="-1" aria-label="Proyecto anterior" data-en-aria="Previous project">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
       </button>
       <div class="cf-dots" id="cf-dots" aria-hidden="true"></div>
-      <button class="cf-arrow" type="button" data-dir="1" aria-label="Proyecto siguiente">
+      <button class="cf-arrow" type="button" data-dir="1" aria-label="Proyecto siguiente" data-en-aria="Next project">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
       </button>
     </div>
-    <p class="cf-hint">Arrastrá o deslizá para explorar</p>
+    <p class="cf-hint" data-en="Drag or swipe to explore">Arrastrá o deslizá para explorar</p>
+  </div>
+</section>
+
+<section class="brand" id="brand">
+  <div class="container">
+    <header class="section-head">
+      <p class="section-eyebrow" data-en="Brand identity">Identidad de marca</p>
+      <h2 class="section-title" data-en="I also build brands from scratch.">También creo marcas desde cero.</h2>
+      <p class="section-lead" data-en="For Cariocas House I designed the whole identity: logo and symbol, color palette, typography, usage rules and voice. Here's a look at the brand book.">Para Cariocas House diseñé toda la identidad: logo e isotipo, paleta de colores, tipografía, usos y voz de marca. Esta es una muestra del brand book.</p>
+    </header>
+
+    <div class="brand-grid">
+      <article class="brand-card brand-logo">
+        <span class="brand-kicker" data-en="Logo &amp; symbol">Logo e isotipo</span>
+        <div class="brand-wordmark">cariocas</div>
+        <p data-en="The symbol is an open 'C' holding a confetti burst — a flash and a few dots that speak of celebration.">El isotipo es una "C" abierta que sostiene un estallido de confeti: un destello y unos puntos que hablan de celebración.</p>
+      </article>
+
+      <article class="brand-card brand-palette">
+        <span class="brand-kicker" data-en="Palette · Coral &amp; Cream">Paleta · Coral &amp; Crema</span>
+        <div class="swatches">
+          <div class="swatch"><span class="chip" style="background:#E76F51"></span><b>Coral</b><code>#E76F51</code></div>
+          <div class="swatch"><span class="chip" style="background:#2A9D8F"></span><b data-en="Turquoise">Turquesa</b><code>#2A9D8F</code></div>
+          <div class="swatch"><span class="chip" style="background:#FAF3E0"></span><b data-en="Cream">Crema</b><code>#FAF3E0</code></div>
+          <div class="swatch"><span class="chip" style="background:#2B2B2B;border-color:rgba(255,255,255,.25)"></span><b data-en="Charcoal">Carbón</b><code>#2B2B2B</code></div>
+        </div>
+        <p class="brand-note" data-en="60·30·10 rule: coral is saved for buttons and calls to action, so it stands out.">Regla 60·30·10: el coral se reserva para botones y llamados a la acción, por eso resalta.</p>
+      </article>
+
+      <article class="brand-card brand-type">
+        <span class="brand-kicker" data-en="Typography">Tipografía</span>
+        <div class="type-row">
+          <span class="type-specimen" style="font-family:'Poppins',sans-serif;font-weight:700">Aa</span>
+          <div class="type-meta"><b>Poppins</b><small data-en="Headings">Títulos</small></div>
+        </div>
+        <div class="type-row">
+          <span class="type-specimen" style="font-weight:600">Aa</span>
+          <div class="type-meta"><b>Inter</b><small data-en="Body text">Texto</small></div>
+        </div>
+      </article>
+
+      <article class="brand-card brand-voice">
+        <span class="brand-kicker" data-en="Brand voice">Voz de marca</span>
+        <ul class="voice-tags">
+          <li data-en="Warm">Cercana</li><li data-en="Festive">Festiva</li><li data-en="Clear">Clara</li><li data-en="Upbeat">Entusiasta</li>
+        </ul>
+        <p class="brand-note" data-en="Like a friend who knows parties: close, cheerful and clear. Talks to 'you', excites without overdoing it.">Como un amigo que sabe de fiestas: cercana, alegre y clara. Habla de "vos", entusiasma sin exagerar.</p>
+      </article>
+    </div>
+
+    <div class="brand-footer">
+      <a class="btn btn-primary" href="assets/Cariocas-Brandbook.pdf" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>
+        <span data-en="View full brand book (PDF)">Ver brand book completo (PDF)</span>
+      </a>
+      <a class="btn btn-outline" href="https://cariocashouse.com/" target="_blank" rel="noopener">
+        <span data-en="See it live">Verlo en vivo</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+    </div>
   </div>
 </section>
 
 <section class="process" id="process">
   <div class="container">
     <header class="section-head">
-      <p class="section-eyebrow">Proceso</p>
-      <h2 class="section-title">Cómo trabajo.</h2>
+      <p class="section-eyebrow" data-en="Process">Proceso</p>
+      <h2 class="section-title" data-en="How I work.">Cómo trabajo.</h2>
     </header>
 
     <ol class="process-list">
       <li class="process-step">
         <span class="step-num">01</span>
-        <h3>Descubrimiento</h3>
-        <p>Entiendo tu negocio, objetivos y a quién le hablás.</p>
+        <h3 data-en="Discovery">Descubrimiento</h3>
+        <p data-en="I understand your business, your goals and who you're talking to.">Entiendo tu negocio, objetivos y a quién le hablás.</p>
       </li>
       <li class="process-step">
         <span class="step-num">02</span>
-        <h3>Estrategia</h3>
-        <p>Defino la estructura, el contenido y la experiencia de la web.</p>
+        <h3 data-en="Strategy">Estrategia</h3>
+        <p data-en="I define the structure, the content and the experience of the site.">Defino la estructura, el contenido y la experiencia de la web.</p>
       </li>
       <li class="process-step">
         <span class="step-num">03</span>
-        <h3>Desarrollo</h3>
-        <p>Construyo la solución con tecnologías modernas y foco en velocidad.</p>
+        <h3 data-en="Development">Desarrollo</h3>
+        <p data-en="I build the solution with modern technologies and a focus on speed.">Construyo la solución con tecnologías modernas y foco en velocidad.</p>
       </li>
       <li class="process-step">
         <span class="step-num">04</span>
-        <h3>Lanzamiento</h3>
-        <p>Publico, optimizo y dejo todo listo para crecer.</p>
+        <h3 data-en="Launch">Lanzamiento</h3>
+        <p data-en="I publish, optimize and leave everything ready to grow.">Publico, optimizo y dejo todo listo para crecer.</p>
       </li>
     </ol>
   </div>
@@ -415,11 +484,11 @@
   <div class="container cta-inner">
     <div class="cta-block" aria-hidden="true"></div>
     <div class="cta-copy">
-      <p class="section-eyebrow">Próximo paso</p>
-      <h2>¿Tenés un proyecto en mente?</h2>
-      <p>Construyamos algo que realmente haga la diferencia.</p>
+      <p class="section-eyebrow" data-en="Next step">Próximo paso</p>
+      <h2 data-en="Have a project in mind?">¿Tenés un proyecto en mente?</h2>
+      <p data-en="Let's build something that truly makes a difference.">Construyamos algo que realmente haga la diferencia.</p>
       <a class="btn btn-primary btn-lg" href="#contact">
-        Hablemos
+        <span data-en="Let's talk">Hablemos</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
       </a>
     </div>
@@ -429,9 +498,9 @@
 <section class="contact" id="contact">
   <div class="container contact-inner">
     <div class="contact-copy">
-      <p class="section-eyebrow">Contacto</p>
-      <h2 class="section-title">Trabajemos juntos.</h2>
-      <p class="contact-lead">Contame sobre tu proyecto y veamos cómo puedo ayudarte. Respondo primero por WhatsApp.</p>
+      <p class="section-eyebrow" data-en="Contact">Contacto</p>
+      <h2 class="section-title" data-en="Let's work together.">Trabajemos juntos.</h2>
+      <p class="contact-lead" data-en="Tell me about your project and let's see how I can help. I reply first on WhatsApp.">Contame sobre tu proyecto y veamos cómo puedo ayudarte. Respondo primero por WhatsApp.</p>
 
       <ul class="contact-list">
         <li>
@@ -458,7 +527,7 @@
     <form class="contact-form" novalidate>
       <div class="form-row">
         <label>
-          <span>Nombre</span>
+          <span data-en="Name">Nombre</span>
           <input type="text" name="name" required autocomplete="name">
         </label>
         <label>
@@ -467,15 +536,15 @@
         </label>
       </div>
       <label>
-        <span>Proyecto</span>
-        <input type="text" name="project" placeholder="Ej: Tienda Tienda Nube para dermocosmética" required>
+        <span data-en="Project">Proyecto</span>
+        <input type="text" name="project" placeholder="Ej: Sitio web para mi negocio" data-en-ph="E.g. A website for my business" required>
       </label>
       <label>
-        <span>Mensaje</span>
+        <span data-en="Message">Mensaje</span>
         <textarea name="message" rows="5" required></textarea>
       </label>
       <button type="submit" class="btn btn-primary">
-        Enviar mensaje
+        <span data-en="Send message">Enviar mensaje</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
       </button>
       <p class="form-note" role="status" aria-live="polite"></p>
@@ -492,16 +561,17 @@
         <span class="logo-dot" aria-hidden="true"></span>
         <span class="logo-text">Bryan Realpe</span>
       </a>
-      <p>Web Developer · Automation · Technology</p>
+      <p data-en="Web Design · Automation · AI">Diseño web · Automatización · IA</p>
     </div>
 
     <nav class="footer-nav" aria-label="Pie">
       <ul>
-        <li><a href="#top">Inicio</a></li>
-        <li><a href="#about">Sobre mí</a></li>
-        <li><a href="#services">Servicios</a></li>
-        <li><a href="#projects">Proyectos</a></li>
-        <li><a href="#contact">Contacto</a></li>
+        <li><a href="#top" data-en="Home">Inicio</a></li>
+        <li><a href="#about" data-en="About">Sobre mí</a></li>
+        <li><a href="#services" data-en="Services">Servicios</a></li>
+        <li><a href="#projects" data-en="Work">Proyectos</a></li>
+        <li><a href="#brand" data-en="Brand">Marca</a></li>
+        <li><a href="#contact" data-en="Contact">Contacto</a></li>
       </ul>
     </nav>
 
@@ -517,10 +587,10 @@
       </a>
     </div>
 
-    <p class="footer-copy">© <span id="year">2026</span> Bryan Realpe. Todos los derechos reservados.</p>
+    <p class="footer-copy">© <span id="year">2026</span> Bryan Realpe. <span data-en="All rights reserved.">Todos los derechos reservados.</span></p>
   </div>
 </footer>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
